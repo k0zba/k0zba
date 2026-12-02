@@ -1,5 +1,5 @@
 <!-- Üst bant -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:7c2d12,100:f97316&height=190&section=header&text=Do%C4%9Fukan%20KOZBA&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=SEO%20%26%20Server%20Administration%20Expert&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Doğukan KOZBA — SEO & Server Administration Expert" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:7c2d12,100:f97316&height=190&section=header&text=Do%C4%9Fukan%20KOZBA&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=SEO%20%C2%B7%20Server%20Administration%20Expert&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Doğukan KOZBA — SEO & Server Administration Expert" />
 
 <div align="center">
 
