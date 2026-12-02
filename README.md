@@ -1,28 +1,93 @@
-<h1 align="center">Merhaba 👋, Ben Doğukan KOZBA</h1>
-<h3 align="center">SEO & Server Administration Expert!</h3>
+<!-- Üst bant -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:7c2d12,100:f97316&height=190&section=header&text=Do%C4%9Fukan%20KOZBA&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=SEO%20%26%20Server%20Administration%20Expert&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Doğukan KOZBA — SEO & Server Administration Expert" />
 
-- 🚀 **SEO'da** 10 yıl, 📝 **Editörlük'te** 5 yıl, **Server Administration'da** ise 2 yılı aşkın süredir profesyonel olarak hizmet vermekteyim.
+<div align="center">
 
-<h2 align="left">Aktif Projelerim:</h2>
+<a href="https://www.kozba.net/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=F97316&center=true&vCenter=true&width=620&lines=SEO'da+10+y%C4%B1ld%C4%B1r+sahaday%C4%B1m+%F0%9F%9A%80;Linux+%C2%B7+Nginx+%C2%B7+Plesk+%C2%B7+CloudPanel+%F0%9F%96%A5%EF%B8%8F;PHP+ile+h%C4%B1zl%C4%B1+ve+SEO+uyumlu+yaz%C4%B1l%C4%B1mlar+%E2%9A%A1;%C3%96l%C3%A7%C3%BClebilir+b%C3%BCy%C3%BCme+%F0%9F%93%88" alt="Yazan animasyon" /></a>
 
-- 🛡️ [**CSA Digital**](https://csadigital.net/)
+<br/>
 
-- 📝 [**KOZBA.ORG**](https://www.kozba.org)
+<a href="https://www.kozba.net/"><img src="https://img.shields.io/badge/kozba.net-0f172a?style=for-the-badge&logo=googlechrome&logoColor=f97316" alt="kozba.net" /></a>
+<a href="https://www.youtube.com/@Kozba"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.linkedin.com/in/kozba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/KozbaNET"><img src="https://img.shields.io/badge/@KozbaNET-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.udemy.com/user/dogukan-kozba/"><img src="https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy" /></a>
+<a href="mailto:admin@kozba.net"><img src="https://img.shields.io/badge/admin@kozba.net-f97316?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-posta" /></a>
 
-- 🚀 [**Mekanik SEO**](https://mekanikseo.com/)
+</div>
 
-- 🤖 [**CashGPT**](https://csadigital.net/yazilim/cashgpt-yapay-zeka-makale) 
+---
 
-- 🤖 [**BiBlog**](https://csadigital.net/yazilim/bi-blog-gelismis-yapay-zeka-blog-ve-haber-scripti) 
+## 👋 Merhaba, ben Doğukan
 
+Sakarya'dan **SEO** ve **sunucu yönetimi** üzerine çalışıyorum. Siteleri hem arama motorlarında hem de sunucu tarafında hızlı, güvenli ve ölçülebilir şekilde büyütmeyi seviyorum.
 
+<table>
+<tr>
+<td align="center" width="33%"><h3>🚀 10+ yıl</h3>SEO</td>
+<td align="center" width="33%"><h3>📝 5+ yıl</h3>Editörlük</td>
+<td align="center" width="33%"><h3>🖥️ 2+ yıl</h3>Server Administration</td>
+</tr>
+</table>
 
-<h3 align="left">İletişim:</h3>
-<p align="left">
-<a href="https://www.youtube.com/@Kozba" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@kozba" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/kozba/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kozba" height="30" width="40" /></a>
-<a href="https://twitter.com/KozbaORG" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@KozbaORG" height="30" width="40" /></a>
-<a href="https://www.udemy.com/user/dogukan-kozba/" target="blank"><img align="center" src="https://avatars.githubusercontent.com/u/1714691?s=280&v=4" alt="dogukan-kozba" height="30" width="40" /></a>
+- 🔍 Teknik SEO, site içi optimizasyon, içerik stratejisi ve schema yapıları
+- 🛠️ Linux sunucular, Nginx / Apache, Plesk ve CloudPanel, Cloudflare, güvenlik sıkılaştırma
+- ⚡ PHP ile framework'süz, hızlı ve SEO uyumlu web yazılımları
+- 📫 Bana **[admin@kozba.net](mailto:admin@kozba.net)** üzerinden ulaşabilirsiniz
+
+## 🧰 Kullandığım teknolojiler
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,tailwind,python,wordpress&theme=dark" alt="Geliştirme" /><br/>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,apache,cloudflare,docker,git,github,vscode&theme=dark" alt="Sunucu ve araçlar" />
 </p>
 
-- 📫 Bana **dogukan@kozba.net** üzerinden de ulaşabilirsiniz.
+## 🌟 Öne çıkan proje
+
+<table>
+<tr>
+<td width="55%" valign="middle">
+
+### [💬 Kozba Forum](https://github.com/k0zba/kozba-forum)
+
+Saf PHP ile yazılmış, framework'süz, modern **forum + blog** yazılımı.
+
+- Rol bazlı yetkilendirme (25 ayrıntılı izin)
+- Grafikli yönetim paneli ve sunucu ortam raporu
+- Dinamik Schema.org, sitemap, otomatik WebP
+- Uygulama parolalı REST API, koyu / açık tema
+
+<a href="https://github.com/k0zba/kozba-forum"><img src="https://img.shields.io/badge/Depoyu_incele-0f172a?style=flat-square&logo=github&logoColor=white" alt="Depo" /></a>
+<a href="https://forum.kozba.net"><img src="https://img.shields.io/badge/Canl%C4%B1_demo-f97316?style=flat-square&logo=googlechrome&logoColor=white" alt="Canlı demo" /></a>
+<img src="https://img.shields.io/badge/PHP-8.5-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.5" />
+<img src="https://img.shields.io/badge/Lisans-MIT-22c55e?style=flat-square" alt="MIT" />
+
+</td>
+<td width="45%" valign="middle">
+<a href="https://github.com/k0zba/kozba-forum"><img src="https://raw.githubusercontent.com/k0zba/kozba-forum/main/docs/ekran/anasayfa.webp" alt="Kozba Forum ekran görüntüsü" width="100%" /></a>
+</td>
+</tr>
+</table>
+
+## 💼 Aktif projelerim
+
+| | Proje | Açıklama |
+|:-:|---|---|
+| 🛡️ | **[CSA Digital](https://csadigital.net/)** | Hosting, reseller hosting ve sunucu hizmetleri |
+| 📝 | **[KOZBA.ORG](https://www.kozba.org)** | Teknoloji, Windows, Office ve sosyal medya içerik platformu |
+| 🚀 | **[Mekanik SEO](https://mekanikseo.com/)** | SEO hizmetleri |
+| 🤖 | **[CashGPT](https://csadigital.net/yazilim/cashgpt-yapay-zeka-makale)** | Yapay zekâ ile makale üretim yazılımı |
+| 🤖 | **[BiBlog](https://csadigital.net/yazilim/bi-blog-gelismis-yapay-zeka-blog-ve-haber-scripti)** | Gelişmiş yapay zekâ destekli blog ve haber scripti |
+
+## 📊 GitHub
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=k0zba&theme=dark&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&locale=tr" alt="GitHub seri istatistikleri" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=k0zba&label=Profil%20g%C3%B6r%C3%BCnt%C3%BClenme&color=f97316&style=flat-square" alt="Profil görüntülenme" />
+</p>
+
+<!-- Alt bant -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,45:7c2d12,100:0f172a&height=110&section=footer" width="100%" alt="" />
