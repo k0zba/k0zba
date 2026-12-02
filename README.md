@@ -1,18 +1,17 @@
 <!-- Üst bant -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:7c2d12,100:f97316&height=190&section=header&text=Do%C4%9Fukan%20KOZBA&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=SEO%20%C2%B7%20Server%20Administration%20Expert&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Doğukan KOZBA — SEO & Server Administration Expert" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:7c2d12,100:f97316&height=190&section=header&text=Do%C4%9Fukan%20KOZBA&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=SEO%20%C2%B7%20Server%20Administration%20Expert&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Doğukan KOZBA — SEO ve Server Administration Expert" />
 
 <div align="center">
 
-<a href="https://www.kozba.net/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=F97316&center=true&vCenter=true&width=620&lines=SEO'da+10+y%C4%B1ld%C4%B1r+sahaday%C4%B1m+%F0%9F%9A%80;Linux+%C2%B7+Nginx+%C2%B7+Plesk+%C2%B7+CloudPanel+%F0%9F%96%A5%EF%B8%8F;PHP+ile+h%C4%B1zl%C4%B1+ve+SEO+uyumlu+yaz%C4%B1l%C4%B1mlar+%E2%9A%A1;%C3%96l%C3%A7%C3%BClebilir+b%C3%BCy%C3%BCme+%F0%9F%93%88" alt="Yazan animasyon" /></a>
+<a href="https://www.kozba.net/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=F97316&center=true&vCenter=true&width=640&lines=Veriye+dayal%C4%B1+ak%C4%B1ll%C4%B1+pazarlama+stratejileri+%F0%9F%93%88;SEO'da+10+y%C4%B1ld%C4%B1r+sahaday%C4%B1m+%F0%9F%9A%80;7.700%2B+Udemy+kursiyeri+%C2%B7+3.500%2B+YouTube+takip%C3%A7isi+%F0%9F%8E%93;Linux+%C2%B7+Ubuntu+%C2%B7+Cloudflare+%C2%B7+WordPress+%F0%9F%96%A5%EF%B8%8F" alt="Yazan animasyon" /></a>
 
 <br/>
 
 <a href="https://www.kozba.net/"><img src="https://img.shields.io/badge/kozba.net-0f172a?style=for-the-badge&logo=googlechrome&logoColor=f97316" alt="kozba.net" /></a>
 <a href="https://www.youtube.com/@Kozba"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://www.linkedin.com/in/kozba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/KozbaNET"><img src="https://img.shields.io/badge/@KozbaNET-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://www.udemy.com/user/dogukan-kozba/"><img src="https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy" /></a>
-<a href="mailto:admin@kozba.net"><img src="https://img.shields.io/badge/admin@kozba.net-f97316?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-posta" /></a>
+<a href="mailto:dogukan@kozba.net"><img src="https://img.shields.io/badge/dogukan@kozba.net-f97316?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-posta" /></a>
 
 </div>
 
@@ -20,29 +19,75 @@
 
 ## 👋 Merhaba, ben Doğukan
 
-Sakarya'dan **SEO** ve **sunucu yönetimi** üzerine çalışıyorum. Siteleri hem arama motorlarında hem de sunucu tarafında hızlı, güvenli ve ölçülebilir şekilde büyütmeyi seviyorum.
+> *“Dijital dünyada zirve tesadüf değildir; kodun mekaniği ile içeriğin stratejisini aynı frekansta buluşturma sanatıdır.”*
+
+1994'te Sakarya'da başlayan yolculuğum, lise yıllarında dijital dünyaya duyduğum merakla stratejik bir boyut kazandı. **Sakarya Üniversitesi İşletme Fakültesi**'nden mezun olduktan sonra teorik işletme bilgimi dijitalin teknik gücüyle birleştirdim.
+
+10 yılı aşkın süredir **WordPress ve SEO** ekosisteminin içindeyim; sayısız projede performans, hız ve görünürlük odaklı çözümler geliştirdim. 2021'de başlattığım **KOZBA YouTube kanalı** ve **Udemy** eğitimlerimle bu birikimi on binlerce kişiye ulaştırıyorum. Bugün **[KOZBA.NET](https://www.kozba.net/)** ile tecrübemi, markaların ölçülebilir büyüme hedefleri için bir iş modeline dönüştürüyorum.
 
 <table>
 <tr>
 <td align="center" width="33%"><h3>🚀 10+ yıl</h3>SEO</td>
-<td align="center" width="33%"><h3>📝 5+ yıl</h3>Editörlük</td>
-<td align="center" width="33%"><h3>🖥️ 2+ yıl</h3>Server Administration</td>
+<td align="center" width="33%"><h3>📝 12+ yıl</h3>Editörlük</td>
+<td align="center" width="33%"><h3>🖥️ 5+ yıl</h3>Server Administration</td>
 </tr>
 </table>
 
-- 🔍 Teknik SEO, site içi optimizasyon, içerik stratejisi ve schema yapıları
-- 🛠️ Linux sunucular, Nginx / Apache, Plesk ve CloudPanel, Cloudflare, güvenlik sıkılaştırma
-- ⚡ PHP ile framework'süz, hızlı ve SEO uyumlu web yazılımları
-- 📫 Bana **[admin@kozba.net](mailto:admin@kozba.net)** üzerinden ulaşabilirsiniz
+- 🔍 Teknik SEO, site içi optimizasyon, içerik stratejisi ve backlink danışmanlığı
+- ⚡ WordPress site hızlandırma, performans ve görünürlük odaklı çözümler
+- 🛠️ Linux / Ubuntu sunucular, Cloudflare, yüksek ölçekli hosting altyapısı
+- 📫 Bana **[dogukan@kozba.net](mailto:dogukan@kozba.net)** üzerinden ulaşabilirsiniz
+
+## 📈 Rakamlarla KOZBA
+
+<table>
+<tr>
+<td align="center" width="25%"><h3>500+</h3>Kurulumu tamamlanan web sitesi</td>
+<td align="center" width="25%"><h3>1M+</h3>Aylık ziyaretçiye ulaşan blog projesi</td>
+<td align="center" width="25%"><h3>7.700+</h3>Udemy kursiyeri</td>
+<td align="center" width="25%"><h3>2021</h3>Yılından beri ücretsiz SEO eğitimleri</td>
+</tr>
+</table>
 
 ## 🧰 Kullandığım teknolojiler
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,tailwind,python,wordpress&theme=dark" alt="Geliştirme" /><br/>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,apache,cloudflare,docker,git,github,vscode&theme=dark" alt="Sunucu ve araçlar" />
+  <img src="https://skillicons.dev/icons?i=html,php,js,linux,ubuntu,cloudflare,wordpress&theme=dark" alt="HTML, PHP, JavaScript, Linux, Ubuntu, Cloudflare, WordPress" />
 </p>
 
-## 🌟 Öne çıkan proje
+## 💼 Aktif projelerim ve şirketlerim
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ☁️ [CSA Digital](https://csadigital.net/)
+Yeni nesil bulut web servisleri. Kısa sürede **1.000'i aşkın aktif hosting ve sunucu müşterisine** ulaşarak yüksek ölçekli altyapı yönetiminde derin bir tecrübe edindik.
+
+</td>
+<td width="33%" valign="top">
+
+### 🔗 [Backlink Danışmanı](https://www.backlinkdanismani.com/)
+Türkiye'nin backlink otoritesiyle kurduğumuz stratejik ortaklıkla **binlerce markanın** dijital büyümesine rehberlik ettik; **“Next-Gen SEO”** eğitim projesini birlikte hayata geçirdik.
+
+</td>
+<td width="33%" valign="top">
+
+### 🤖 [CashGPT](https://csadigital.net/yazilim/cashgpt-yapay-zeka-makale)
+CSA Digital bünyesinde geliştirdiğimiz, **yapay zekâ ile makale üretim** yazılımı. Teknolojiyi tüketen değil, üreten tarafta olmanın ürünü.
+
+</td>
+</tr>
+</table>
+
+## 🎓 Eğitimler
+
+| | Platform | |
+|:-:|---|---|
+| ▶️ | **[YouTube · @Kozba](https://www.youtube.com/@Kozba)** | 2021'den beri SEO dünyasındaki bilgi kirliliğine karşı net ve veriye dayalı içerikler · **3.500+ takipçi** |
+| 🎓 | **[Udemy](https://www.udemy.com/user/dogukan-kozba/)** | 2022'den beri SEO Eğitimi ve WordPress Site Hızlandırma kursları · **7.700+ kursiyer** |
+
+## 🌟 Öne çıkan açık kaynak proje
 
 <table>
 <tr>
@@ -68,16 +113,6 @@ Saf PHP ile yazılmış, framework'süz, modern **forum + blog** yazılımı.
 </td>
 </tr>
 </table>
-
-## 💼 Aktif projelerim
-
-| | Proje | Açıklama |
-|:-:|---|---|
-| 🛡️ | **[CSA Digital](https://csadigital.net/)** | Hosting, reseller hosting ve sunucu hizmetleri |
-| 📝 | **[KOZBA.ORG](https://www.kozba.org)** | Teknoloji, Windows, Office ve sosyal medya içerik platformu |
-| 🚀 | **[Mekanik SEO](https://mekanikseo.com/)** | SEO hizmetleri |
-| 🤖 | **[CashGPT](https://csadigital.net/yazilim/cashgpt-yapay-zeka-makale)** | Yapay zekâ ile makale üretim yazılımı |
-| 🤖 | **[BiBlog](https://csadigital.net/yazilim/bi-blog-gelismis-yapay-zeka-blog-ve-haber-scripti)** | Gelişmiş yapay zekâ destekli blog ve haber scripti |
 
 ## 📊 GitHub
 
